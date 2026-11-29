@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Beatles Vinyl Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html">Beatles <span>Vinyl Store</span></a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="hamburger" for="nav-toggle" aria-label="Buka menu"><span></span><span></span><span></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="index.html#produk">Koleksi</a></li>
+        <li><a class="active" href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get in touch</p>
+          <h1>Kontak &amp; Pemesanan</h1>
+          <p>Isi formulir berikut untuk bertanya atau memesan piringan hitam album The Beatles.</p>
+        </div>
+
+        <div class="contact-layout">
+          <section class="contact-form-card" aria-labelledby="form-title">
+            <h2 id="form-title">Form Pemesanan</h2>
+            <form action="kontak.html" method="get">
+              <fieldset>
+                <legend>Data Pemesan</legend>
+                <div class="form-group">
+                  <label for="nama">Nama <span aria-hidden="true">*</span></label>
+                  <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="subjek">Album / Subjek</label>
+                  <select id="subjek" name="subjek">
+                    <option value="">Pilih album atau subjek</option>
+                    <option>Abbey Road</option><option>Revolver</option><option>Sgt. Pepper's</option>
+                    <option>The White Album</option><option>Let It Be</option><option>Rubber Soul</option>
+                    <option>Informasi lainnya</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="pesan">Pesan</label>
+                  <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan album yang ingin dipesan atau pertanyaan kamu..."></textarea>
+                </div>
+                <div class="form-actions">
+                  <button class="button button-primary" type="submit">Kirim</button>
+                  <button class="button button-outline" type="reset">Reset</button>
+                </div>
+              </fieldset>
+            </form>
+            <p class="form-note">* Wajib diisi. Form ini merupakan contoh formulir website statis.</p>
+          </section>
+
+          <section class="service-card" aria-labelledby="service-title">
+            <h2 id="service-title">Daftar Layanan</h2>
+            <div class="table-wrap">
+              <table class="service-table">
+                <caption>Informasi layanan Beatles Vinyl Store</caption>
+                <thead><tr><th scope="col">Layanan</th><th scope="col">Harga</th><th scope="col">Durasi</th></tr></thead>
+                <tbody>
+                  <tr><td>Pemesanan vinyl</td><td>Sesuai album</td><td>3–7 hari</td></tr>
+                  <tr><td>Album koleksi</td><td>Mulai Rp310.000</td><td>3–7 hari</td></tr>
+                  <tr><td>Cek ketersediaan</td><td>Gratis</td><td>Via formulir/Chat</td></tr>
+                  <tr><td>Informasi produk</td><td>Gratis</td><td>Via formulir/Chat</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">.</p>
+          </section>
+        </div>
+
+        <section class="contact-card contact-details">
+          <h2>Beatles Vinyl Store</h2>
+          <p>Silakan kirim pesan melalui formulir untuk menanyakan album, stok, atau proses pemesanan
+            atau WhatsApp ke 082233528734 .</p>
+          <div class="hero-buttons"><a class="button button-primary" href="index.html#produk">Lihat Album</a><a class="button button-outline" href="index.html">Kembali ke Beranda</a></div>
+        </section>
+      </div>
+    </section>
+    <!-- Bagian lokasi referensi: Liverpool, Inggris -->
+    <section class="section location-section">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Music history</p><h2>Jejak The Beatles</h2><p>Liverpool, kota asal The Beatles, Inggris.</p></div>
+        <div class="map-wrapper"><iframe src="https://maps.google.com/maps?q=Liverpool%20England&t=&z=12&ie=UTF8&iwloc=&output=embed" title="Peta Liverpool, Inggris" width="100%" height="350" style="border:0" loading="lazy" allowfullscreen></iframe></div>
+        <p class="map-note"><a href="https://maps.google.com/?q=Liverpool+England" target="_blank" rel="noopener">Buka Liverpool di Google Maps</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div><a class="footer-brand" href="index.html">Beatles Vinyl Store</a><p>Classic albums, timeless memories.</p></div>
+      <div class="student-info"><p>Ahmad Fahmin Nazhirin</p><p>NPM 2510020085</p><p>3A si Non Reg BJB</p></div>
+      <p class="copyright">© 2026 Beatles Vinyl Store</p>
+    </div>
+  </footer>
+</body>
+</html>
